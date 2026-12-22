@@ -406,10 +406,10 @@ $namaBulanSingkat = array('', 'Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', '
         </div>
         <p class="footer-brand-desc">Unit pendukung pengembangan kreativitas mahasiswa UPN Veteran Yogyakarta melalui Program Kreativitas Mahasiswa (PKM) menuju PIMNAS.</p>
         <div class="footer-socials">
-          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn" title="Instagram">📸</a>
-          <a href="https://wa.me/" target="_blank" rel="noopener" class="social-btn" title="WhatsApp">💬</a>
+          <a href="https://instagram.com/pkmcenterupnvy/" target="_blank" rel="noopener" class="social-btn" title="Instagram">📸</a>
+          <a href="https://whatsapp.com/channel/0029Vb0fIvRJZg4C5w7us33E" target="_blank" rel="noopener" class="social-btn" title="WhatsApp">💬</a>
           <a href="mailto:pkm@upnyk.ac.id" class="social-btn" title="Email">✉️</a>
-          <a href="https://youtube.com" target="_blank" rel="noopener" class="social-btn" title="YouTube">▶️</a>
+          <a href="https://www.youtube.com/@isrupnveteranyogyakarta3395" target="_blank" rel="noopener" class="social-btn" title="YouTube">▶️</a>
         </div>
       </div>
       <div>
