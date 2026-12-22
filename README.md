@@ -1,35 +1,35 @@
-# Program Kreativitas Mahasiswa Universitas Esa Unggul
+# Program Kreativitas Mahasiswa UPN Veteran Yogyakarta
 
-Website resmi Program Kreativitas Mahasiswa Universitas Esa Unggul.
+Website resmi Program Kreativitas Mahasiswa UPN Veteran Yogyakarta.
 
-# Dokumentasi Website PKM Universitas Esa Unggul
+# Dokumentasi Website PKM UPN Veteran Yogyakarta
 
 ## Daftar Halaman
 ### Halaman Pengguna Umum
 
-* **Beranda**: Halaman utama website yang berisi informasi tentang PKM dan Universitas Esa Unggul.
-* **Tentang Kami**: Halaman yang berisi informasi tentang sejarah, visi, misi, dan struktur organisasi Universitas Esa Unggul.
-* **Pengumuman**: Halaman yang berisi pengumuman-pengumuman resmi dari PKM Universitas Esa Unggul.
-* **Berita**: Halaman yang berisi berita-berita tentang kegiatan dan prestasi PKM Universitas Esa Unggul.
-* **Gallery**: Halaman yang berisi foto-foto tentang kegiatan dan prestasi PKM Universitas Esa Unggul.
+* **Beranda**: Halaman utama website yang berisi informasi tentang PKM dan UPN Veteran Yogyakarta.
+* **Tentang Kami**: Halaman yang berisi informasi tentang sejarah, visi, misi, dan struktur organisasi UPN Veteran Yogyakarta.
+* **Pengumuman**: Halaman yang berisi pengumuman-pengumuman resmi dari PKM UPN Veteran Yogyakarta.
+* **Berita**: Halaman yang berisi berita-berita tentang kegiatan dan prestasi PKM UPN Veteran Yogyakarta.
+* **Gallery**: Halaman yang berisi foto-foto tentang kegiatan dan prestasi PKM UPN Veteran Yogyakarta.
 * **Login**: Halaman yang berisi formulir login untuk masuk akun Program Kreativitas Mahasiswa.
 
 ### Halaman Pengguna Mahasiswa
 
-* **Beranda**: Halaman utama website yang berisi informasi tentang PKM dan Universitas Esa Unggul.
-* **Tentang Kami**: Halaman yang berisi informasi tentang sejarah, visi, misi, dan struktur organisasi Universitas Esa Unggul.
-* **Pengumuman**: Halaman yang berisi pengumuman-pengumuman resmi dari PKM Universitas Esa Unggul.
-* **Berita**: Halaman yang berisi berita-berita tentang kegiatan dan prestasi PKM Universitas Esa Unggul.
-* **Gallery**: Halaman yang berisi foto-foto tentang kegiatan dan prestasi PKM Universitas Esa Unggul.
+* **Beranda**: Halaman utama website yang berisi informasi tentang PKM dan UPN Veteran Yogyakarta.
+* **Tentang Kami**: Halaman yang berisi informasi tentang sejarah, visi, misi, dan struktur organisasi UPN Veteran Yogyakarta.
+* **Pengumuman**: Halaman yang berisi pengumuman-pengumuman resmi dari PKM UPN Veteran Yogyakarta.
+* **Berita**: Halaman yang berisi berita-berita tentang kegiatan dan prestasi PKM UPN Veteran Yogyakarta.
+* **Gallery**: Halaman yang berisi foto-foto tentang kegiatan dan prestasi PKM UPN Veteran Yogyakarta.
 * **Pengajuan Usulan**: Halaman yang berisi formulir pendaftaran untuk mengikuti Program Kreativitas Mahasiswa.
 
 ### Halaman Pengguna Operator
 
-* **Beranda**: Halaman utama website yang berisi informasi tentang PKM dan Universitas Esa Unggul.
-* **Tentang Kami**: Halaman yang berisi informasi tentang sejarah, visi, misi, dan struktur organisasi Universitas Esa Unggul.
-* **Pengumuman**: Halaman yang berisi pengumuman-pengumuman resmi dari PKM Universitas Esa Unggul.
-* **Berita**: Halaman yang berisi berita-berita tentang kegiatan dan prestasi PKM Universitas Esa Unggul.
-* **Gallery**: Halaman yang berisi foto-foto tentang kegiatan dan prestasi PKM Universitas Esa Unggul.
+* **Beranda**: Halaman utama website yang berisi informasi tentang PKM dan UPN Veteran Yogyakarta.
+* **Tentang Kami**: Halaman yang berisi informasi tentang sejarah, visi, misi, dan struktur organisasi UPN Veteran Yogyakarta.
+* **Pengumuman**: Halaman yang berisi pengumuman-pengumuman resmi dari PKM UPN Veteran Yogyakarta.
+* **Berita**: Halaman yang berisi berita-berita tentang kegiatan dan prestasi PKM UPN Veteran Yogyakarta.
+* **Gallery**: Halaman yang berisi foto-foto tentang kegiatan dan prestasi PKM UPN Veteran Yogyakarta.
 * **Identitas Usulan**: Halaman yang berisi daftar data formulir pendaftaran mahasiswa yang mengikuti Program Kreativitas Mahasiswa.
 
 ## Daftar Akses Akun
